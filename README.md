@@ -1,9 +1,5 @@
 # Bank Marketing Analytics Pipeline
 
-**MVP de Engenharia de Dados — Pós-graduação em Ciência de Dados e Analytics (PUC-Rio)**
-
-**Autor:** Raphael Santiago · [GitHub](https://github.com/saintsago)
-
 Pipeline de dados em nuvem, de ponta a ponta, construído no **Databricks (Free Edition)** com **arquitetura medalhão** (Bronze → Silver → Gold), **Delta Lake**, **Unity Catalog** e modelagem dimensional em **esquema estrela**. O pipeline responde a perguntas de negócio sobre campanhas de telemarketing de um banco português.
 
 ![Databricks](https://img.shields.io/badge/Databricks-Free%20Edition-FF3621?logo=databricks&logoColor=white)
